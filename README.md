@@ -1,2 +1,2 @@
 # Flipkart-Sales-Dashboard
-An interactive dashboard analyzing Flipkart’s sales data with KPIs, product insights, discounts, ratings, and payment trends. Features include drill-through on bottom products, slicers for interactivity, and clear data storytelling
+An interactive Sales Dashboard built in Power BI to analyze Flipkart’s sales data. The project showcases KPIs, product performance, discounts, ratings, and payment trends with dynamic features like slicers and drill-through.
